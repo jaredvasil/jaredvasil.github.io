@@ -18,7 +18,9 @@ My peer-reviewed journal articles with associated data and code are below.
 
 # Peer-Reviewed Journal Articles
 
-PDFs of either the published article or the accepted manuscript are hyperlinked. Data and code are hyperlinked below their associated publication. Clicking the hyperlink will download a .zip file. Inside of this .zip file is a folder system with a .Rproj file. The published analysis can be reproduced by running the .r or .rmd script within the .Rproj file. The folder system is configured so that the entire analysis pipeline - from data import to posterior inference, including figures and tables - can be completed in one command (plus commands for package installation, if any).
+PDFs of published articles or the accepted manuscripts are hyperlinked. Data and code are hyperlinked below the associated publication.
+
+*Instructions for Reproducing Published Results*: Click the data and code hyperlink. This downloads a .zip file. Opening the .zip file produces a folder system that contains a .Rproj file (i.e., an RStudio environment), as well as other files and sub-folders. Open the .Rproj file and then the programming script ending in .r or .rmd. Running the script with command + option + R (Mac) or control + alt + R (PC) will reproduce the entire published analysis, from data import to posterior inference and most or all figures and tables. Additional commands may be required for package installation.
 
 ## Articles
 
