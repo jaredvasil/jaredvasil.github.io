@@ -14,7 +14,7 @@ Currently, I am a Postdoctoral Fellow in the [COMPARE Lab](https://www.comparela
 
 My peer-reviewed journal articles with their associated data and code are below.
 
-**keywords**: development; evolution; self-conception; communication; collaboration; Bayes
+**keywords**: self-conception; communication; collaboration; development; evolution; Bayesian inference
 
 # Peer-Reviewed Journal Articles
 
