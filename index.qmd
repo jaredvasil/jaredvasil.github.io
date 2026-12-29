@@ -14,7 +14,7 @@ I am a Postdoctoral Fellow in the Center for Possible Minds, Department of Anthr
 
 # Peer-Reviewed Journal Articles
 
-*Instructions for Reproducing Published Results*: Click the data and code hyperlink. This downloads a .zip file. Opening the .zip file produces a folder system that contains a .Rproj file (i.e., an RStudio environment), as well as other files and sub-folders. Open the .Rproj file and then the programming script ending in .r or .rmd. Running the script with command + option + R (Mac) or control + alt + R (PC) will reproduce the entire published analysis, from data import to posterior inference and most or all figures and tables. Additional commands may be required for package installation.
+*Instructions for Reproducing Published Results*: Click the data and code hyperlink. This downloads a .zip file. Opening the .zip file produces a folder system that contains a .Rproj file and other files and sub-folders. Open the .Rproj file and then the programming script ending in .r or .rmd. Run the script to reproduce the published analysis. Additional commands may be required for package installation.
 
 ## Articles
 
