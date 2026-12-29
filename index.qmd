@@ -24,7 +24,7 @@ PDFs of published articles or the accepted manuscripts are hyperlinked. Data and
 
 ## Articles
 
-14. [**Vasil**, J., & Tomasello, M. Cultural Common Ground and Four-Year-Olds’ Referential Informativeness. (2026). *Journal of Child Language*.](papers/vasil_tomasello_26.pdf)
+14. [**Vasil**, J., & Tomasello, M. Cultural Common Ground and Four-Year-Olds’ Referential Informativeness. (2027). *Journal of Child Language*.](papers/vasil_tomasello_27.pdf)
     - [Data and code](data_and_code/data_and_code_for_vasil_tomasello_2026.zip)
 
 <!-- -->
