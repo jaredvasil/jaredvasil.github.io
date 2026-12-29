@@ -8,7 +8,7 @@ format: html
 ![](cowboy_hat_edited.png){style="border-radius: 50%; object-fit: cover; object-position: center 30%" width="200"}
 :::
 
-I am a Postdoctoral Fellow in the Center for Possible Minds, Department of Anthropology, and Program in Cognitive Science at Indiana University ([CV](papers/vasil_cv_dec26.pdf), [Google Scholar](https://scholar.google.com/citations?user=h2CNbSMAAAAJ&hl=en)). I study self-conception by investigating young children's social and communicative behavior. I earned my PhD under the supervision of Michael Tomasello at Duke University in 2024. My peer-reviewed journal articles are below.
+I am a Postdoctoral Fellow in the Center for Possible Minds, Department of Anthropology, and Program in Cognitive Science at Indiana University ([CV](papers/vasil_cv_dec26.pdf), [Google Scholar](https://scholar.google.com/citations?user=h2CNbSMAAAAJ&hl=en)). I study self-conception by investigating young children's social and communicative behavior. I earned my PhD in 2024 under the supervision of Michael Tomasello at Duke University. My peer-reviewed journal articles are below.
 
 **keywords**: self-conception; communication; collaboration; development; evolution; Bayesian inference
 
