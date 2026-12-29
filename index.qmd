@@ -10,7 +10,7 @@ format: html
 
 My name is Jared Vasil ([CV](papers/vasil_cv_dec26.pdf), [Google Scholar](https://scholar.google.com/citations?user=h2CNbSMAAAAJ&hl=en)). I am a psychologist interested in how people think about themselves ("self-conception"). To study this topic, I investigate young children's social and communicative behavior.
 
-I am a Postdoctoral Fellow in the [COMPARE Lab](https://www.comparelab.org/) and at the [Center for Possible Minds](https://www.possibleminds.org/) at Indiana University. I earned my PhD from Duke University in 2024 under the supervision of Michael Tomasello.
+I am a Postdoctoral Fellow at Indiana University in the [COMPARE Lab](https://www.comparelab.org/) and [Center for Possible Minds](https://www.possibleminds.org/). I earned my PhD in 2024 under the supervision of Michael Tomasello at Duke University.
 
 My peer-reviewed journal articles with associated data and code are below.
 
@@ -18,9 +18,7 @@ My peer-reviewed journal articles with associated data and code are below.
 
 # Peer-Reviewed Journal Articles
 
-PDFs of either the published article or the accepted manuscript are hyperlinked. Asterisks indicate mentees. These individuals contributed substantively to study conceptualization, design, data collection, and analysis en route to a thesis.
-
-*Instructions*: Data and code are hyperlinked below their associated publication. Clicking the hyperlink will download a .zip file. Inside of this .zip file is a folder system with a .Rproj file. The published analysis can be reproduced by running the .r or .rmd script within the .Rproj file. The folder system is configured so that the entire analysis pipeline - from data import to posterior inference, including figures and tables - can be completed in one command (plus commands for package installation, if any).
+PDFs of either the published article or the accepted manuscript are hyperlinked. Data and code are hyperlinked below their associated publication. Clicking the hyperlink will download a .zip file. Inside of this .zip file is a folder system with a .Rproj file. The published analysis can be reproduced by running the .r or .rmd script within the .Rproj file. The folder system is configured so that the entire analysis pipeline - from data import to posterior inference, including figures and tables - can be completed in one command (plus commands for package installation, if any).
 
 ## Articles
 
@@ -47,17 +45,17 @@ PDFs of either the published article or the accepted manuscript are hyperlinked.
 
 <!-- -->
 
-9.  [**Vasil**, J., Provençal\*, M., & Tomasello, M. (2024). Effects of “We”-framing and partner number on 2- and 3-year-olds’ sense of commitment. *Cognitive Development*.](papers/vasil_provencal_tomasello_24.pdf)
+9.  [**Vasil**, J., Provençal, M., & Tomasello, M. (2024). Effects of “We”-framing and partner number on 2- and 3-year-olds’ sense of commitment. *Cognitive Development*.](papers/vasil_provencal_tomasello_24.pdf)
     - [Data and code](data_and_code/data_and_code_for_vasil_provencal_tomasello_2024.zip)
 
 <!-- -->
 
-8.  [**Vasil**, J., Price\*, D., & Tomasello, M. (2024). Thought and language: Effects of group-mindedness on young children’s interpretation of exclusive we. *Child Development*.](papers/vasil_price_tomasello_24.pdf)
+8.  [**Vasil**, J., Price, D., & Tomasello, M. (2024). Thought and language: Effects of group-mindedness on young children’s interpretation of exclusive we. *Child Development*.](papers/vasil_price_tomasello_24.pdf)
     - [Data and code](data_and_code/data_and_code_for_vasil_price_tomasello_2024.zip)
 
 <!-- -->
 
-7.  [**Vasil**, J., Capoot\*, C., & Tomasello, M. (2024). Effects of group entitativity on young English-speaking children’s interpretation of inclusive We. *PLOS ONE*.](papers/vasil_capoot_tomasello_24.pdf)
+7.  [**Vasil**, J., Capoot, C., & Tomasello, M. (2024). Effects of group entitativity on young English-speaking children’s interpretation of inclusive We. *PLOS ONE*.](papers/vasil_capoot_tomasello_24.pdf)
     - [Data and code](data_and_code/data_and_code_for_vasil_capoot_tomasello_2024.zip)
 
 <!-- -->
